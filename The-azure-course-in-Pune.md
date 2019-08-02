@@ -1,0 +1,5 @@
+# Introduction to Azure Course # what is azure microsoft ?
+With Azure technology, Microsoft provides a Cheap and Cost Effective solution for deploying and managing Applications, Services and Machines in the Cloud. Course objective includes implementation and usage of Azure Infrastructure Components such as Azure Virtual Machines, Azure Storage Technologies, Azure Virtual Networks, Azure Web and Mobile Apps, Azure Active Directory (Azure AD) and Integration of on premise Windows Active Directory with Azure. The course contents are tremendously useful for candidates who are working for organization that are planning to move some of Infrastructure Resources to Azure Cloud or deploy some new services or machines in Microsoft Azure Cloud.
+
+
+https://www.sevenmentor.com/azure-training-institute-in-pune.php
